@@ -36,21 +36,56 @@ class Main {
     
   }
 
-  String LevelOne(String s, char[] sub, char[] sub2){
+
+  String LevelOne(String s){
     String bld="";
-    char ch ='';
-    int index=0;
     for(int x=0; x<=s.length()-1; x++){
       ch=s.charAt(x);
-      index=indexOf(ch,sub);
-      if(index!=-1){
-        bld+=sub2[index];
+      ascii = (int)ch;
+      // Swapping Letters to Numbers
+      if(ascii == 97 || ascii == 65){
+        ascii = 52
+        bld += (char)ascii
       }
-      else{
-        bld+=ch;
+      elseif(ascii == 69 || ascii == 101){
+        ascii = 51
+        bld += (char)ascii
+      }
+      elseif(ascii == 73 || ascii == 105){
+        ascii = 49
+        bld += (char)ascii
+      }
+      elseif(ascii == 79 || ascii == 111){
+        ascii = 48
+        bld += (char)ascii
+      }
+      elseif(ascii == 85 || ascii == 117){
+        ascii = 56
+        bld += (char)ascii
+      }
+      // Swapping Letters to Numbers
+      if(ascii == 52){
+        ascii = 97
+        bld += (char)ascii
+      }
+      elseif(ascii == 51){
+        ascii = 101
+        bld += (char)ascii
+      }
+      elseif(ascii == 49){
+        ascii = 105
+        bld += (char)ascii
+      }
+      elseif(ascii == 48){
+        ascii = 111
+        bld += (char)ascii
+      }
+      elseif(ascii == 56){
+        ascii = 117
+        bld += (char)ascii
+      }
       }
     }
-    return bld;
   }
 
   String LevelTwo(String S){
