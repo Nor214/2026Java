@@ -37,10 +37,10 @@ class Main {
   }
 
 
-  String LevelOne(String s){
+  String LevelOne(String message){
     String bld="";
-    for(int x=0; x<=s.length()-1; x++){
-      ch=s.charAt(x);
+    for(int x=0; x<=message.length()-1; x++){
+      ch=message.charAt(x);
       ascii = (int)ch;
       // Swapping Letters to Numbers
       if(ascii == 97 || ascii == 65){
@@ -84,14 +84,40 @@ class Main {
         ascii = 117
         bld += (char)ascii
       }
+      bld += message.charAt(x);
       }
     }
   }
 
-  String LevelTwo(String S){
+  String LevelTwo(String Message){
     String bld="";
-    char ch ='';
-    int index=0;
+    Char[] = DLowercase{'a','b','c','d','e','f','g','h','i','j','k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z'};
+    Char[] = DUppercase{'A','B','C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T','U','V','W','X','Y','Z'};
+    Char[] = DNumeros{'0', '1', '2', '3', '4', '5', '6', '7', '8', '9'};
+    Char[] = DNumSym{'!', '@', '#', '$', '%', '^', '&', '*', '(', ')'};
+    Char[] = DOther{'-', '_', '=', '+', '[', '{', ']', '}', '|', ';', ':', ',', '<', '.', '>', '/', '?'};
+    String[] = Lowercase{"61","62","63","64","65","66","67","68","69","6a","6b","6c","6d","6e","6f","70","71","72","73","74","75","76","77","78","79","7a"};
+    String[] = Uppercase{"41","42","43","44","45","46","47","48","49","4a","4b","4c","4d","4e","4f","50","51","52","53","54","55","56","57","58","59","5a"};
+    String[] = Numeros{"30", "31", "32", "33", "34", "35", "36", "37", "38", "39"};
+    String[] = NumSym{"21", "40", "23" , "24", "25", "5e", "26", "2a", "28", "29"};
+    String[] = Other{"2d", "5f", "3d", "2b", "5b", "7b", "5d", "7d", "5c", "7c", "3b", "3a", "27", "22", "2c", "3c", "2e", "3e", "2f", "3f"};
+    for(int x=0; x<=message.length()-1; x++){
+      if(message.charAt(x) == DLowercase[x]){
+        bld += Lowercase[x];
+      }
+      else if(message.charAt(x) == DUppercase[x]){
+        bld += Uppercase[x];
+      }
+      else if(message.charAt(x) == DNumeros[x]){
+        bld += Numeros[x];
+      } 
+      else if(message.charAt(x) == DNumSym[x]){
+        bld += NumSym[x];
+      }  
+      else(message.charAt(x) == DOther[x]){
+        bld += Other[x];
+      }     
+    }
   }
 
   String LevelThree(String S){
