@@ -85,6 +85,7 @@ class Main {
         bld += (char)ascii
       }
       bld += message.charAt(x);
+      return bld;  
       }
     }
   }
@@ -102,28 +103,48 @@ class Main {
     String[] = NumSym{"21", "40", "23" , "24", "25", "5e", "26", "2a", "28", "29"};
     String[] = Other{"2d", "5f", "3d", "2b", "5b", "7b", "5d", "7d", "5c", "7c", "3b", "3a", "27", "22", "2c", "3c", "2e", "3e", "2f", "3f"};
     for(int x=0; x<=message.length()-1; x++){
-      if(message.charAt(x) == DLowercase[x]){
-        bld += Lowercase[x];
+      for(int y=0; y<=DLowercase.length-1; y++){
+        if(message.charAt(x) == DLowercase[y]){
+        bld += Lowercase[y];
+        }
       }
-      else if(message.charAt(x) == DUppercase[x]){
-        bld += Uppercase[x];
-      }
-      else if(message.charAt(x) == DNumeros[x]){
-        bld += Numeros[x];
+      for(int y=0; y<=DUppercase.length-1; y++){
+        if(message.charAt(x) == DUppercase[y]){
+        bld += Uppercase[y];
+        }
       } 
-      else if(message.charAt(x) == DNumSym[x]){
-        bld += NumSym[x];
-      }  
-      else(message.charAt(x) == DOther[x]){
-        bld += Other[x];
-      }     
+      for(int y=0; y<=DUppercase.length-1; y++){
+        if(message.charAt(x) == DNumeros[y]){
+        bld += DNumeros[y];
+        }
+      }    
+      for(int y=0; y<=DUppercase.length-1; y++){
+        if(message.charAt(x) == DNumSym[y]){
+        bld += DNumSym[y];
+        }
+      } 
+      for(int y=0; y<=DUppercase.length-1; y++){
+        if(message.charAt(x) == DOther[y]){
+        bld += Other[y];
+        }
+      }
+      return bld;        
     }
   }
 
-  String LevelThree(String S){
-    String bld="";
-    char ch ='';
-    int index=0;
+  String LevelThree(String message3){
+    for(int x=0; x<=message3.length()-1; x+=4){
+      let check = message3 % 4
+      if(message3 % 4 == 1){
+        bld += message3.substring
+      else{
+        bld += "/u" + message3.substring(x, x+4);
+      }
+      return bld;
+      }
+
+    }
+
   }
   
   int indexOf(char ch, char[] arry){
