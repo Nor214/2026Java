@@ -90,7 +90,7 @@ class Main {
     }
   }
 
-  String LevelTwo(String Message){
+  String LevelTwo(String message2){
     String bld="";
     Char[] = DLowercase{'a','b','c','d','e','f','g','h','i','j','k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z'};
     Char[] = DUppercase{'A','B','C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T','U','V','W','X','Y','Z'};
@@ -102,29 +102,29 @@ class Main {
     String[] = Numeros{"30", "31", "32", "33", "34", "35", "36", "37", "38", "39"};
     String[] = NumSym{"21", "40", "23" , "24", "25", "5e", "26", "2a", "28", "29"};
     String[] = Other{"2d", "5f", "3d", "2b", "5b", "7b", "5d", "7d", "5c", "7c", "3b", "3a", "27", "22", "2c", "3c", "2e", "3e", "2f", "3f"};
-    for(int x=0; x<=message.length()-1; x++){
+    for(int x=0; x<=message2.length()-1; x++){
       for(int y=0; y<=DLowercase.length-1; y++){
-        if(message.charAt(x) == DLowercase[y]){
+        if(message2.charAt(x) == DLowercase[y]){
         bld += Lowercase[y];
         }
       }
       for(int y=0; y<=DUppercase.length-1; y++){
-        if(message.charAt(x) == DUppercase[y]){
+        if(message2.charAt(x) == DUppercase[y]){
         bld += Uppercase[y];
         }
       } 
       for(int y=0; y<=DUppercase.length-1; y++){
-        if(message.charAt(x) == DNumeros[y]){
+        if(message2.charAt(x) == DNumeros[y]){
         bld += DNumeros[y];
         }
       }    
       for(int y=0; y<=DUppercase.length-1; y++){
-        if(message.charAt(x) == DNumSym[y]){
+        if(message2.charAt(x) == DNumSym[y]){
         bld += DNumSym[y];
         }
       } 
       for(int y=0; y<=DUppercase.length-1; y++){
-        if(message.charAt(x) == DOther[y]){
+        if(message2.charAt(x) == DOther[y]){
         bld += Other[y];
         }
       }
