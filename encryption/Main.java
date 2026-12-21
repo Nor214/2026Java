@@ -44,45 +44,45 @@ class Main {
       ascii = (int)ch;
       // Swapping Letters to Numbers
       if(ascii == 97 || ascii == 65){
-        ascii = 52
-        bld += (char)ascii
+        ascii = 52;
+        bld += (char)ascii;
       }
       elseif(ascii == 69 || ascii == 101){
-        ascii = 51
-        bld += (char)ascii
+        ascii = 51;
+        bld += (char)ascii;
       }
       elseif(ascii == 73 || ascii == 105){
-        ascii = 49
-        bld += (char)ascii
+        ascii = 49;
+        bld += (char)ascii;
       }
       elseif(ascii == 79 || ascii == 111){
-        ascii = 48
-        bld += (char)ascii
+        ascii = 48;
+        bld += (char)ascii;
       }
       elseif(ascii == 85 || ascii == 117){
-        ascii = 56
-        bld += (char)ascii
+        ascii = 56;
+        bld += (char)ascii;
       }
       // Swapping Letters to Numbers
       if(ascii == 52){
-        ascii = 97
-        bld += (char)ascii
+        ascii = 97;
+        bld += (char)ascii;
       }
       elseif(ascii == 51){
-        ascii = 101
-        bld += (char)ascii
+        ascii = 101;
+        bld += (char)ascii;
       }
       elseif(ascii == 49){
-        ascii = 105
-        bld += (char)ascii
+        ascii = 105;
+        bld += (char)ascii;
       }
       elseif(ascii == 48){
-        ascii = 111
-        bld += (char)ascii
+        ascii = 111;
+        bld += (char)ascii;
       }
       elseif(ascii == 56){
-        ascii = 117
-        bld += (char)ascii
+        ascii = 117;
+        bld += (char)ascii;
       }
       bld += message.charAt(x);
       return bld;  
@@ -134,12 +134,12 @@ class Main {
 
   String LevelThree(String message3){
     for(int x=0; x<=message3.length()-1; x+=4){
-      let check = message3 % 4
+      let check = message3 % 4;
       bld += "/u" + message3.substring(x, x+4);
       if(message3 % 4 == 1){
-        bld += message3.substring(message3.length()-1)
+        bld += message3.substring(message3.length()-1);
       else{
-        bld += ""
+        bld += "";
       }
       return bld;
       }
