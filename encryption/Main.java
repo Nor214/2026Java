@@ -135,10 +135,11 @@ class Main {
   String LevelThree(String message3){
     for(int x=0; x<=message3.length()-1; x+=4){
       let check = message3 % 4
+      bld += "/u" + message3.substring(x, x+4);
       if(message3 % 4 == 1){
-        bld += message3.substring
+        bld += message3.substring(message3.length()-1)
       else{
-        bld += "/u" + message3.substring(x, x+4);
+        bld += ""
       }
       return bld;
       }
