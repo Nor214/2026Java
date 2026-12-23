@@ -43,38 +43,42 @@ class Main {
       char chara = message.charAt(x);
       int ascii = (int)chara;
       // Swapping Letters to Numbers
-      if(ascii == 97 || ascii == 65);{
+      if (ascii == 97 || ascii == 65) {
         ascii = 52;
         bld += (char)ascii;      
-      } else if(ascii == 69 || ascii == 101);{
+      } else if (ascii == 69 || ascii == 101) {
         ascii = 51;
         bld += (char)ascii;
-      } else if(ascii == 73 || ascii == 105);{
+      } else if (ascii == 73 || ascii == 105) {
         ascii = 49;
         bld += (char)ascii;
-      } else if(ascii == 79 || ascii == 111);{
+      } else if (ascii == 79 || ascii == 111) {
         ascii = 48;
         bld += (char)ascii;
-      } else if(ascii == 85 || ascii == 117);{
+      } else if (ascii == 85 || ascii == 117) {
         ascii = 56;
         bld += (char)ascii;
+      } else {
+        bld += "error";
       }
       // Swapping Letters to Numbers
-      if(ascii == 52){
+      if (ascii == 52) {
         ascii = 97;
         bld += (char)ascii;
-      } else if(ascii == 51);{
+      } else if (ascii == 51) {
         ascii = 101;
         bld += (char)ascii;
-      } else if(ascii == 49);{
+      } else if (ascii == 49) {
         ascii = 105;
         bld += (char)ascii;
-      } else if(ascii == 48);{
+      } else if (ascii == 48) {
         ascii = 111;
         bld += (char)ascii;
-      } else if(ascii == 56);{
+      } else if (ascii == 56) {
         ascii = 117;
         bld += (char)ascii;
+      } else {
+        bld += "error";
       }
       bld += message.charAt(x);
       return bld;  
@@ -83,11 +87,11 @@ class Main {
 
   String LevelTwo(String message2){
     String bld="";
-    Char[] DLowercase = {'a','b','c','d','e','f','g','h','i','j','k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z'};
-    Char[] DUppercase = {'A','B','C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T','U','V','W','X','Y','Z'};
-    Char[] DNumeros = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9'};
-    Char[] DNumSym = {'!', '@', '#', '$', '%', '^', '&', '*', '(', ')'};
-    Char[] DOther = {'-', '_', '=', '+', '[', '{', ']', '}', '|', ';', ':', ',', '<', '.', '>', '/', '?'};
+    char[] DLowercase = {'a','b','c','d','e','f','g','h','i','j','k','l','m','n','o','p','q','r','s','t','u','v','w','x','y','z'};
+    char[] DUppercase = {'A','B','C','D','E','F','G','H','I','J','K','L','M','N','O','P','Q','R','S','T','U','V','W','X','Y','Z'};
+    char[] DNumeros = {'0', '1', '2', '3', '4', '5', '6', '7', '8', '9'};
+    char[] DNumSym = {'!', '@', '#', '$', '%', '^', '&', '*', '(', ')'};
+    char[] DOther = {'-', '_', '=', '+', '[', '{', ']', '}', '|', ';', ':', ',', '<', '.', '>', '/', '?'};
     String[] Lowercase = {"61","62","63","64","65","66","67","68","69","6a","6b","6c","6d","6e","6f","70","71","72","73","74","75","76","77","78","79","7a"};
     String[] Uppercase = {"41","42","43","44","45","46","47","48","49","4a","4b","4c","4d","4e","4f","50","51","52","53","54","55","56","57","58","59","5a"};
     String[] Numeros = {"30", "31", "32", "33", "34", "35", "36", "37", "38", "39"};
@@ -124,8 +128,9 @@ class Main {
   }
 
   String LevelThree(String message3){
+    int MLength = message3.length();
     for(int x=0; x<=message3.length()-1; x+=4){
-      let check = message3 % 4;
+      int check = Mlength % 4;
       bld += "/u" + message3.substring(x, x+4);
       if (message3 % 4 == 1){
         bld += message3.substring(message3.length()-1);
